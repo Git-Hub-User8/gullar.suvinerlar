@@ -1,0 +1,26 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 150px;
+  height: 200px;
+  border: 2px solid lightgray;
+  background-color: lightgray;
+  border-radius: 15px;
+  align-items: flex-end;
+}
+
+button {
+  background-color: white;
+  border-radius: 5px;
+}
+
+.cards {
+  justify-content: space-around;
+  display: flex;
+  flex-wrap: wrap;
+  gap:  5px;
+}
